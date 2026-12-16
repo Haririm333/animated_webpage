@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOLT COLA — Charged Kola Refreshment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-loading">
+  <!-- Preloader overlay -->
+  <div id="loader" class="loader" role="status" aria-live="polite" aria-label="Loading experience">
+    <div class="loader-inner">
+      <div class="loader-brand">VOLT COLA</div>
+      <div class="loader-bar-track" aria-hidden="true">
+        <div id="loader-bar" class="loader-bar-fill"></div>
+      </div>
+      <div class="loader-meta">
+        <span>Chilling frames</span>
+        <span id="loader-percent" class="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal floating header -->
+  <header class="top-bar">
+    <a href="#top" class="brand-mark" aria-label="VOLT COLA home">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>VOLT COLA</span>
+    </a>
+    <span class="spec-pill">330 ML &bull; ICE-COLD</span>
+  </header>
+
+  <!-- 500vh Scroll-Animation Stage -->
+  <main id="top">
+    <section id="scroll-stage" class="scroll-stage" aria-label="VOLT COLA interactive product showcase">
+      <div class="sticky-viewport">
+        <canvas id="product-canvas" aria-label="360-degree VOLT COLA can animation"></canvas>
+
+        <!-- Beat 1: Start — Name & Tagline -->
+        <article class="story-beat story-beat--start" data-beat="start">
+          <div class="beat-content">
+            <p class="beat-eyebrow">SMALL-BATCH SPARKLING KOLA</p>
+            <h1 class="beat-title beat-title--hero">VOLT COLA</h1>
+            <p class="beat-copy">
+              Crisp dark kola charged with bright citrus and pure kinetic chill.
+            </p>
+          </div>
+          <div id="scroll-cue" class="scroll-cue" aria-hidden="true">
+            <span>Scroll to explore</span>
+            <span class="scroll-cue-arrow">&darr;</span>
+          </div>
+        </article>
+
+        <!-- Beat 2: Middle — Feature 1 -->
+        <article class="story-beat story-beat--left" data-beat="middle">
+          <div class="beat-content">
+            <p class="beat-eyebrow">01 / MICRO-CARBONATION</p>
+            <h2 class="beat-title">High-voltage fizz.</h2>
+            <p class="beat-copy">
+              Cold-infused under high pressure for finer, sharper bubbles that hold their snap from first crack to last drop.
+            </p>
+          </div>
+        </article>
+
+        <!-- Beat 3: Close-up — Feature 2 -->
+        <article class="story-beat story-beat--right" data-beat="closeup">
+          <div class="beat-content">
+            <p class="beat-eyebrow">02 / BOTANICAL EXTRACT</p>
+            <h2 class="beat-title">Real kola. Clean lift.</h2>
+            <p class="beat-copy">
+              West African kola nut, zesty lime oil, and subtle cane warmth—locked inside condensation-beaded aluminum.
+            </p>
+          </div>
+        </article>
+
+        <!-- Beat 4: End — CTA Button -->
+        <article class="story-beat story-beat--end" data-beat="end">
+          <div class="beat-content beat-content--center">
+            <p class="beat-eyebrow">330 ML CHILLED PACK</p>
+            <h2 class="beat-title">Taste the spark.</h2>
+            <p class="beat-copy">
+              Twelve ice-ready cans delivered straight from our cold-fill line.
+            </p>
+            <div class="cta-row">
+              <button id="cta-btn" class="cta-btn" type="button">
+                ORDER VOLT COLA
+              </button>
+            </div>
+            <p id="cta-feedback" class="cta-feedback" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <!-- Subtle scroll progress rail -->
+        <div class="progress-rail" aria-hidden="true">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
